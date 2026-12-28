@@ -1,0 +1,12 @@
+{
+  "name": "e2e-api-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An end-to-end suite that drives a form flow the way a browser does: cookies, hidden token, redirect, page text",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "report": "node scripts/scenarios.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
