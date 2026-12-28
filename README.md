@@ -58,3 +58,6 @@ node scripts/scenarios.mjs  # writes results/e2e-report.md
 
 - Repository: https://github.com/Gsj0/e2e-api-ui
 - Tags: #QA #Testing #E2E #APITesting
+- Write-up: https://dev.to/usifz/my-end-to-end-suite-found-the-api-creating-two-orders-from-one-request-1joh
+- Bluesky: https://bsky.app/profile/usifz.bsky.social/post/3n5ppbz2iz224
+- X post: pending (X is quiet this week)
